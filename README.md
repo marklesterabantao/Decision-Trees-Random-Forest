@@ -1,7 +1,7 @@
 # Decision-Trees-Random-Forest
 Simple loan approval classification using Decision Tree and Random Forest, with feature importance visualization.
 
-# Loan Approval Classification – Decision Trees & Random Forest
+# Loan Approval Classification
 
 This repository contains a simple example of predicting **loan approval** using:
 - **Decision Tree Classifier**
